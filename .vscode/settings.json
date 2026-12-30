@@ -1,0 +1,11 @@
+{
+    "commentTranslate.source": "Bing",
+
+    "python.defaultInterpreterPath": "/usr/bin/python3",
+    "python.analysis.extraPaths": ["/opt/ros/rolling/lib/python3.14/site-packages"],
+
+
+    "python.analysis.indexing": true,
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "ros.distro": "rolling"
+}

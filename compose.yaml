@@ -1,0 +1,14 @@
+services:
+  rolling-dev:
+    image: ${ROS2_IMAGE:-ros:rolling-ros-base-resolute}
+    pull_policy: never
+    container_name: ros2-rolling-dev
+    init: true
+    command: ["sleep", "infinity"]
+    mem_limit: 2g
+    memswap_limit: 3g
+    working_dir: "${ROS2_WORKSPACE:?set ROS2_WORKSPACE}"
+    volumes:
+      - type: bind
+        source: "${ROS2_WORKSPACE:?set ROS2_WORKSPACE}"
+        target: "${ROS2_WORKSPACE:?set ROS2_WORKSPACE}"
